@@ -71,20 +71,6 @@ This project supports both **text encryption** and **file encryption/decryption*
 
 ---
 
-## 📸 Preview
-
-```text
-(Add application screenshots here)
-```
-
-Example:
-
-```markdown
-![Preview](assets/preview.png)
-```
-
----
-
 ## 📦 Installation
 
 ```bash
